@@ -12,7 +12,7 @@
 6. Conocer los límites reales: versionado, pruebas, licencia *fair-code*, operación en *self-hosting* y seguridad.
 7. Repasar el Módulo 1 y saber qué trae el Módulo 2.
 
-La sesión es **teoría con demostración**: la práctica completa vive en el repositorio `ai-agents-playground`, carpeta `n8n-workflows`.
+La sesión es **teoría con demostración**: la práctica completa vive en el repositorio `ai-agents-playground`, carpeta `n8n-ai-agent/n8n-workflows`.
 
 ## Contenido de esta carpeta
 
@@ -22,7 +22,7 @@ La sesión es **teoría con demostración**: la práctica completa vive en el re
 | [`MARCO_TEORICO.md`](MARCO_TEORICO.md) | Definiciones y conceptos de la sesión (sin código) |
 | `pyproject.toml`, `uv.lock`, `.python-version`, `requirements.txt` | Entorno de la sesión (**Python 3.12**) |
 
-La práctica: **`ai-agents-playground/n8n-workflows/`** (repositorio aparte: <https://github.com/OscarLlamas6/ai-agents-playground>). Allí están el `docker-compose.yml` con n8n, los siete workflows importables y los tickets de ejemplo.
+La práctica: **`ai-agents-playground/n8n-ai-agent/n8n-workflows/`** (repositorio aparte: <https://github.com/OscarLlamas6/ai-agents-playground>). Allí están el `docker-compose.yml` con n8n, los siete workflows importables y los tickets de ejemplo.
 
 ## Requisitos
 
@@ -54,7 +54,7 @@ uv run jupyter lab
 
 O en VS Code: abre **esta carpeta**, abre el `.ipynb` y elige el kernel `.venv`.
 
-El notebook busca los workflows exportados en `../../../ai-agents-playground/n8n-workflows/workflows` (clonando los dos repositorios uno junto al otro). Si los tienes en otro lugar, define la variable de entorno `N8N_WORKFLOWS_DIR`.
+El notebook busca los workflows exportados en `../../../ai-agents-playground/n8n-ai-agent/n8n-workflows/workflows` (clonando los dos repositorios uno junto al otro). Si los tienes en otro lugar, define la variable de entorno `N8N_WORKFLOWS_DIR`.
 
 ## 💰 Qué consume dinero
 
