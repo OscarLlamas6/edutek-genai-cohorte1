@@ -1,6 +1,6 @@
 # Marco teórico · Sesión 12: Automatización con n8n y cierre del Módulo 1
 
-> Documento de apoyo al notebook `s12_n8n_automatizacion.ipynb`. Reúne las definiciones y conceptos de la sesión. No contiene código: los experimentos están en el notebook y los workflows en la práctica `n8n-workflows` del repositorio `ai-agents-playground`. Basado en la documentación de n8n y en la versión **2.47.7** (noviembre de 2026); n8n publica versiones casi cada semana, así que confirma los detalles en [docs.n8n.io](https://docs.n8n.io).
+> Documento de apoyo al notebook `s12_n8n_automatizacion.ipynb`. Reúne las definiciones y conceptos de la sesión. No contiene código: los experimentos están en el notebook y los workflows en la práctica `n8n-ai-agent` del repositorio `ai-agents-playground`. Basado en la documentación de n8n y en la versión **2.47.7** (noviembre de 2026); n8n publica versiones casi cada semana, así que confirma los detalles en [docs.n8n.io](https://docs.n8n.io).
 
 ## Índice
 

@@ -21,7 +21,7 @@ Cada sesión es un **proyecto independiente** (su propio entorno, su propia vers
 | 4 | [S9](s09-langchain-rag-agentico/) | LangChain: características útiles, ingeniería del bucle, memoria de corto y largo plazo, RAG agéntico y el agente servido como API (notebook + `ai-agents-playground/langchain-agentic-rag`) | 3.12 | ✅ | Disponible |
 | 4 | [S10](s10-mcp-herramientas/) | MCP: arquitectura, primitivas, uso y servidor propio (HubSpot) (notebook + `ai-agents-playground/langchain-mcp-advanced-tooling`) | 3.12 | ✅ | Disponible · jue 19 nov |
 | 5 | [S11](s11-langgraph-agentes/) | LangGraph y un agente con RAG, memoria y aprobación humana (notebook + `ai-agents-playground/langgraph-trello-ops-agent`) | 3.12 | ✅ | Disponible · mar 24 nov |
-| 5 | [S12](s12-n8n-automatizacion/) | Automatización con n8n y cierre del módulo (notebook + `ai-agents-playground/n8n-ai-agent/n8n-workflows`) | 3.12 | ✅ | Disponible · jue 26 nov |
+| 5 | [S12](s12-n8n-automatizacion/) | Automatización con n8n y cierre del módulo (notebook + `ai-agents-playground/n8n-ai-agent`) | 3.12 | ✅ | Disponible · jue 26 nov |
 
 > **Numeración.** La S6 a la S8 de las carpetas corresponden a la S7 a la S9 del programa (las sesiones de embeddings y RAG simple se fusionaron en la Semana 2). La **S9 del repositorio es una sesión adicional** (RAG agéntico con LangChain) y desde la **S10** las carpetas **ya no siguen el programa uno a uno**: cada clase de 2,5 h agrupa temas (ver el cambio de calendario al final).
 >

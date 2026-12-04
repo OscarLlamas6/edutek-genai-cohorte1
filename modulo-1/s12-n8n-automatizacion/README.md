@@ -12,7 +12,7 @@
 6. Conocer los límites reales: versionado, pruebas, licencia *fair-code*, operación en *self-hosting* y seguridad.
 7. Repasar el Módulo 1 y saber qué trae el Módulo 2.
 
-La sesión es **teoría con demostración**: la práctica completa vive en el repositorio `ai-agents-playground`, carpeta `n8n-ai-agent/n8n-workflows`.
+La sesión es **teoría con demostración**: la práctica completa vive en el repositorio `ai-agents-playground`, carpeta `n8n-ai-agent`.
 
 ## Contenido de esta carpeta
 
@@ -22,7 +22,7 @@ La sesión es **teoría con demostración**: la práctica completa vive en el re
 | [`MARCO_TEORICO.md`](MARCO_TEORICO.md) | Definiciones y conceptos de la sesión (sin código) |
 | `pyproject.toml`, `uv.lock`, `.python-version`, `requirements.txt` | Entorno de la sesión (**Python 3.12**) |
 
-La práctica: **`ai-agents-playground/n8n-ai-agent/n8n-workflows/`** (repositorio aparte: <https://github.com/OscarLlamas6/ai-agents-playground>). Allí están el `docker-compose.yml` con n8n, los siete workflows importables y los tickets de ejemplo.
+La práctica: **`ai-agents-playground/n8n-ai-agent/`** (repositorio aparte: <https://github.com/OscarLlamas6/ai-agents-playground>). Los siete workflows del triaje están en `workflows/triaje/` y los tickets de ejemplo en `data/tickets/`; se levantan con `task up`, `task credentials` y `task triage:import` (n8n en `http://localhost:5679`).
 
 ## Requisitos
 
@@ -54,7 +54,7 @@ uv run jupyter lab
 
 O en VS Code: abre **esta carpeta**, abre el `.ipynb` y elige el kernel `.venv`.
 
-El notebook busca los workflows exportados en `../../../ai-agents-playground/n8n-ai-agent/n8n-workflows/workflows` (clonando los dos repositorios uno junto al otro). Si los tienes en otro lugar, define la variable de entorno `N8N_WORKFLOWS_DIR`.
+El notebook busca los workflows exportados en `../../../ai-agents-playground/n8n-ai-agent/workflows/triaje` (clonando los dos repositorios uno junto al otro). Si los tienes en otro lugar, define la variable de entorno `N8N_WORKFLOWS_DIR`.
 
 ## 💰 Qué consume dinero
 
@@ -62,7 +62,7 @@ El notebook busca los workflows exportados en `../../../ai-agents-playground/n8n
 | --- | --- |
 | Todo el notebook | **No** |
 | Celdas opcionales de la Parte 9 (llaman al n8n local) | No en modo `simulado`; con modelo real en n8n, centavos o menos por ticket |
-| Práctica `n8n-workflows` | **US$ 0** en modo `simulado`. Con `llm`: de 1 a ≈ 5 llamadas al modelo por ticket (clasificación y, si es alto o crítico, un agente) y de 2 a 4 por mensaje del chat; gratis con LM Studio |
+| Práctica del triaje en `n8n-ai-agent` | **US$ 0** en modo `simulado`. Con `llm`: de 1 a ≈ 5 llamadas al modelo por ticket (clasificación y, si es alto o crítico, un agente) y de 2 a 4 por mensaje del chat; gratis con LM Studio |
 
 Detalle general en [`docs/COSTOS.md`](../../docs/COSTOS.md).
 
